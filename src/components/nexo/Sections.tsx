@@ -98,15 +98,26 @@ export function Services() {
         <p className="mt-16 text-center text-sm font-bold uppercase tracking-[0.22em] text-muted-foreground">
           Também cuidamos de
         </p>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto mt-6 flex max-w-5xl flex-wrap justify-center gap-4">
           {extras.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="flex gap-3 rounded-2xl border border-border bg-card p-5 shadow-card">
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary">
+            <div
+              key={title}
+              className="group relative isolate flex w-full gap-3 overflow-hidden rounded-2xl border border-border bg-card p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-transparent hover:shadow-elegant sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)]"
+            >
+              <span
+                aria-hidden
+                className="absolute inset-0 -z-10 bg-gradient-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+              />
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary transition-colors duration-300 group-hover:bg-white/15 group-hover:text-primary-foreground">
                 <Icon className="size-4" />
               </span>
               <div>
-                <h3 className="text-sm font-bold text-foreground">{title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p>
+                <h3 className="text-sm font-bold text-foreground transition-colors duration-300 group-hover:text-primary-foreground">
+                  {title}
+                </h3>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-primary-foreground/85">
+                  {text}
+                </p>
               </div>
             </div>
           ))}
@@ -182,10 +193,21 @@ export function Commitments() {
         />
         <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {commitments.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="rounded-2xl border border-border bg-card p-6 shadow-card">
-              <Icon className="size-6 text-primary" />
-              <h3 className="mt-4 font-bold text-foreground">{title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{text}</p>
+            <div
+              key={title}
+              className="group relative isolate overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-card transition-all duration-500 hover:-translate-y-1.5 hover:border-transparent hover:shadow-elegant"
+            >
+              <span
+                aria-hidden
+                className="absolute inset-0 -z-10 origin-bottom scale-y-0 bg-gradient-primary transition-transform duration-500 ease-out group-hover:scale-y-100"
+              />
+              <Icon className="size-6 text-primary transition-all duration-500 group-hover:-rotate-6 group-hover:scale-125 group-hover:text-primary-foreground" />
+              <h3 className="mt-4 font-bold text-foreground transition-colors duration-300 group-hover:text-primary-foreground">
+                {title}
+              </h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-primary-foreground/85">
+                {text}
+              </p>
             </div>
           ))}
         </div>

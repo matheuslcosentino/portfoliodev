@@ -65,12 +65,16 @@ export function Faq() {
             <AccordionItem
               key={f.q}
               value={`item-${i}`}
-              className="rounded-2xl border border-border bg-card px-6 shadow-card"
+              className="group relative isolate overflow-hidden rounded-2xl border border-border bg-card px-6 shadow-card transition-[border-color,box-shadow] duration-300 hover:border-primary/40 data-[state=open]:border-transparent data-[state=open]:shadow-elegant"
             >
-              <AccordionTrigger className="py-5 text-left text-base font-bold text-foreground hover:no-underline">
+              <span
+                aria-hidden
+                className="absolute inset-0 -z-10 bg-gradient-primary opacity-0 transition-opacity duration-300 group-data-[state=open]:opacity-100"
+              />
+              <AccordionTrigger className="py-5 text-left text-base font-bold text-foreground transition-colors duration-300 hover:no-underline data-[state=open]:text-primary-foreground [&[data-state=open]>svg]:text-primary-foreground">
                 {f.q}
               </AccordionTrigger>
-              <AccordionContent className="pb-5 text-base leading-relaxed text-muted-foreground">
+              <AccordionContent className="pb-5 text-base leading-relaxed text-muted-foreground transition-colors duration-300 group-data-[state=open]:text-primary-foreground/90">
                 {f.a}
               </AccordionContent>
             </AccordionItem>
