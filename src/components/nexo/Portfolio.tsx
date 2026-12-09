@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import agropecuariaKike from "@/assets/projects/agropecuaria-kike.jpg";
+import anaElisaMamfrim from "@/assets/projects/ana-elisa-mamfrim.jpg";
 import anailde from "@/assets/projects/anailde.jpg";
 import anjosEstetica from "@/assets/projects/anjos-estetica.jpg";
+import autoEletricaBras from "@/assets/projects/auto-eletrica-bras.jpg";
 import barbeariaMoraes from "@/assets/projects/barbearia-moraes.jpg";
 import draAline from "@/assets/projects/dra-aline.jpg";
 import edilene from "@/assets/projects/edilene.jpg";
@@ -10,9 +12,12 @@ import elaineSuarez from "@/assets/projects/elaine-suarez.jpg";
 import eletrotec from "@/assets/projects/eletrotec.jpg";
 import faceClinic from "@/assets/projects/face-clinic.jpg";
 import fisiorun from "@/assets/projects/fisiorun.jpg";
+import jetflixTattoo from "@/assets/projects/jetflix-tattoo.jpg";
 import jraMultimarcas from "@/assets/projects/jra-multimarcas.jpg";
 import kleberLabbati from "@/assets/projects/kleber-labbati.jpg";
+import naveglass from "@/assets/projects/naveglass.jpg";
 import ranchoDoColono from "@/assets/projects/rancho-do-colono.jpg";
+import reArCondicionado from "@/assets/projects/re-ar-condicionado.jpg";
 import sucupira from "@/assets/projects/sucupira.jpg";
 import vanessaAlves from "@/assets/projects/vanessa-alves.jpg";
 import visualMarketing from "@/assets/projects/visual-marketing.jpg";
@@ -24,6 +29,7 @@ const categories = [
   "Advogados",
   "Agropecuárias",
   "Barbearias",
+  "Climatização",
   "Eletrônicos",
   "Estética",
   "Fisioterapia",
@@ -33,7 +39,9 @@ const categories = [
   "Odontologia",
   "Produtos Naturais",
   "Psicólogos",
+  "Tatuagem",
   "Terapeutas",
+  "Vidraçarias",
 ] as const;
 type Category = (typeof categories)[number];
 type Filter = "Todos" | Category;
@@ -49,6 +57,8 @@ type Project = {
 };
 
 // Ordem do carrossel "Todos". Os sites sem `url` ainda aguardam o link publicado.
+// Prévia nova: entra no fim do bloco com link (logo antes dos sem `url`), na categoria que combina;
+// só cria categoria nova se nenhuma servir.
 const projects: Project[] = [
   {
     name: "Grupo Edilene de Melo",
@@ -139,11 +149,52 @@ const projects: Project[] = [
     url: "https://anailde.vercel.app",
   },
   {
+    name: "Auto Elétrica Brás",
+    category: "Mecânicas",
+    location: "Navegantes, SC",
+    image: autoEletricaBras,
+    text: "Auto elétrica com baterias, elétrica automotiva, instalação de som e peças, com pedido de orçamento pelo WhatsApp.",
+    url: "https://siteautoeletricabras.vercel.app",
+  },
+  {
+    name: "Dra. Ana Elisa Mamfrim Farias",
+    category: "Advogados",
+    location: "Navegantes, SC",
+    image: anaElisaMamfrim,
+    text: "Advocacia em Direito Cível, Família, Sucessões e Consumidor, com atendimento personalizado e agendamento pelo WhatsApp.",
+    url: "https://siteanaelisamamfrim.vercel.app",
+  },
+  {
+    name: "R&E Ar-Condicionado",
+    category: "Climatização",
+    location: "Balneário Piçarras, SC",
+    image: reArCondicionado,
+    text: "Venda, instalação, limpeza, carga de gás e manutenção de ar-condicionado, com pedido de orçamento pelo WhatsApp.",
+    url: "https://sitereearcondicionado.vercel.app",
+  },
+  {
+    name: "Naveglass",
+    category: "Vidraçarias",
+    location: "Navegantes, SC",
+    image: naveglass,
+    text: "Vidraçaria e esquadrias em alumínio, com box, envidraçamento de sacada, portas e grades sob medida.",
+    url: "https://sitenaveglass.vercel.app",
+  },
+  {
+    name: "Jetflix Tattoo",
+    category: "Tatuagem",
+    location: "Navegantes, SC",
+    image: jetflixTattoo,
+    text: "Estúdio de tatuagem com estilos variados, trabalhos do tatuador, avaliações do Google e pedido de orçamento.",
+    url: "https://sitejetflixtattoo.vercel.app",
+  },
+  {
     name: "Barbearia Moraes",
     category: "Barbearias",
     location: "Balneário Camboriú, SC",
     image: barbeariaMoraes,
     text: "Barbearia no Centro com serviços, cortes, avaliações do Google e horários de atendimento.",
+    url: "https://barbeariamoraes-ten.vercel.app",
   },
   {
     name: "EletroTEC",
@@ -151,6 +202,7 @@ const projects: Project[] = [
     location: "Balneário Piçarras, SC",
     image: eletrotec,
     text: "Assistência técnica de celulares, notebooks e videogames, com avaliação gratuita pelo WhatsApp.",
+    url: "https://eletrotec-phi.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
@@ -172,6 +224,7 @@ const projects: Project[] = [
     location: "Navegantes, SC",
     image: kleberLabbati,
     text: "Clínica de psicologia com atendimentos, diferenciais e agendamento de sessões pelo WhatsApp.",
+    url: "https://psikleberlabbati.vercel.app",
   },
   {
     name: "Espaço Elaine Suarez",
