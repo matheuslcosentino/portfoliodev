@@ -13,6 +13,7 @@ import elaineSuarez from "@/assets/projects/elaine-suarez.jpg";
 import eletrotec from "@/assets/projects/eletrotec.jpg";
 import faceClinic from "@/assets/projects/face-clinic.jpg";
 import fisiorun from "@/assets/projects/fisiorun.jpg";
+import jardinagemSenem from "@/assets/projects/jardinagem-senem.jpg";
 import jetflixTattoo from "@/assets/projects/jetflix-tattoo.jpg";
 import jraMultimarcas from "@/assets/projects/jra-multimarcas.jpg";
 import kleberLabbati from "@/assets/projects/kleber-labbati.jpg";
@@ -37,6 +38,7 @@ const categories = [
   "Gesso e Elétrica",
   "Gráficas",
   "Imobiliário",
+  "Jardinagem",
   "Mecânicas",
   "Odontologia",
   "Produtos Naturais",
@@ -213,6 +215,14 @@ const projects: Project[] = [
     image: dnGessoEletrica,
     text: "Forro de gesso e drywall, sancas com iluminação embutida, projeto luminotécnico, instalações elétricas e pintura, com orçamento pelo WhatsApp.",
     url: "https://sitedngessoeeletrica.vercel.app",
+  },
+  {
+    name: "Jardinagem Senem",
+    category: "Jardinagem",
+    location: "Penha, SC",
+    image: jardinagemSenem,
+    text: "Poda e corte de árvores, roçada de terrenos, corte de grama e manutenção de jardins, com atendimento direto pelo WhatsApp.",
+    url: "https://sitejardinagemsenem.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
