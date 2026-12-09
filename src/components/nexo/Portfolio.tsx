@@ -6,6 +6,7 @@ import anailde from "@/assets/projects/anailde.jpg";
 import anjosEstetica from "@/assets/projects/anjos-estetica.jpg";
 import autoEletricaBras from "@/assets/projects/auto-eletrica-bras.jpg";
 import barbeariaMoraes from "@/assets/projects/barbearia-moraes.jpg";
+import dnGessoEletrica from "@/assets/projects/dn-gesso-eletrica.jpg";
 import draAline from "@/assets/projects/dra-aline.jpg";
 import edilene from "@/assets/projects/edilene.jpg";
 import elaineSuarez from "@/assets/projects/elaine-suarez.jpg";
@@ -33,6 +34,7 @@ const categories = [
   "Eletrônicos",
   "Estética",
   "Fisioterapia",
+  "Gesso e Elétrica",
   "Gráficas",
   "Imobiliário",
   "Mecânicas",
@@ -203,6 +205,14 @@ const projects: Project[] = [
     image: eletrotec,
     text: "Assistência técnica de celulares, notebooks e videogames, com avaliação gratuita pelo WhatsApp.",
     url: "https://eletrotec-phi.vercel.app",
+  },
+  {
+    name: "DN Gesso e Elétrica",
+    category: "Gesso e Elétrica",
+    location: "Balneário Piçarras, SC",
+    image: dnGessoEletrica,
+    text: "Forro de gesso e drywall, sancas com iluminação embutida, projeto luminotécnico, instalações elétricas e pintura, com orçamento pelo WhatsApp.",
+    url: "https://sitedngessoeeletrica.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
