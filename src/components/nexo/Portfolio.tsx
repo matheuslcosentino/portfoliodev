@@ -221,7 +221,7 @@ const projects: Project[] = [
     category: "Jardinagem",
     location: "Penha, SC",
     image: jardinagemSenem,
-    text: "Poda e corte de árvores, roçada de terrenos, corte de grama e manutenção de jardins, com atendimento direto pelo WhatsApp.",
+    text: "Preparação de terreno, plantio de grama, flores e arbustos, cuidados com o gramado, meio-fio decorativo e poda de árvores, com atendimento direto pelo WhatsApp.",
     url: "https://sitejardinagemsenem.vercel.app",
   },
   {
