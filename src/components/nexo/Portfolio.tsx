@@ -13,6 +13,8 @@ import elaineSuarez from "@/assets/projects/elaine-suarez.jpg";
 import eletrotec from "@/assets/projects/eletrotec.jpg";
 import faceClinic from "@/assets/projects/face-clinic.jpg";
 import fisiorun from "@/assets/projects/fisiorun.jpg";
+import glauciaFerreiraPodologia from "@/assets/projects/glaucia-ferreira-podologia.jpg";
+import harbsPodasJardinagem from "@/assets/projects/harbs-podas-jardinagem.jpg";
 import jardinagemSenem from "@/assets/projects/jardinagem-senem.jpg";
 import jetflixTattoo from "@/assets/projects/jetflix-tattoo.jpg";
 import jraMultimarcas from "@/assets/projects/jra-multimarcas.jpg";
@@ -223,6 +225,22 @@ const projects: Project[] = [
     image: jardinagemSenem,
     text: "Preparação de terreno, plantio de grama, flores e arbustos, cuidados com o gramado, meio-fio decorativo e poda de árvores, com atendimento direto pelo WhatsApp.",
     url: "https://sitejardinagemsenem.vercel.app",
+  },
+  {
+    name: "Glaucia Ferreira Podologia",
+    category: "Estética",
+    location: "Navegantes, SC",
+    image: glauciaFerreiraPodologia,
+    text: "Podologia preventiva, unhas encravadas, calos, micoses e pé diabético, com agendamento pelo WhatsApp.",
+    url: "https://siteglauciaferreirapodologia.vercel.app",
+  },
+  {
+    name: "Harbs Podas & Jardinagem",
+    category: "Jardinagem",
+    location: "Penha, SC",
+    image: harbsPodasJardinagem,
+    text: "Poda de árvores, manutenção de jardins, corte de grama e projeto de jardim novo, com orçamento pelo WhatsApp.",
+    url: "https://siteharbspodasejardinagem.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
