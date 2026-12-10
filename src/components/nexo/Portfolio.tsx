@@ -19,6 +19,7 @@ import jardinagemSenem from "@/assets/projects/jardinagem-senem.jpg";
 import jetflixTattoo from "@/assets/projects/jetflix-tattoo.jpg";
 import jraMultimarcas from "@/assets/projects/jra-multimarcas.jpg";
 import kleberLabbati from "@/assets/projects/kleber-labbati.jpg";
+import liderPetsAgropet from "@/assets/projects/lider-pets-agropet.jpg";
 import naveglass from "@/assets/projects/naveglass.jpg";
 import ranchoDoColono from "@/assets/projects/rancho-do-colono.jpg";
 import reArCondicionado from "@/assets/projects/re-ar-condicionado.jpg";
@@ -241,6 +242,14 @@ const projects: Project[] = [
     image: harbsPodasJardinagem,
     text: "Poda de árvores, manutenção de jardins, corte de grama e projeto de jardim novo, com orçamento pelo WhatsApp.",
     url: "https://siteharbspodasejardinagem.vercel.app",
+  },
+  {
+    name: "Líder Pets Agropet",
+    category: "Agropecuárias",
+    location: "Balneário Piçarras, SC",
+    image: liderPetsAgropet,
+    text: "Pet shop e agropecuária com rações, farmácia veterinária, serviços veterinários, petiscos e acessórios, com contato pelo WhatsApp.",
+    url: "https://siteliderpetsagropet.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
