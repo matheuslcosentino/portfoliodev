@@ -20,6 +20,7 @@ import harbsPodasJardinagem from "@/assets/projects/harbs-podas-jardinagem.jpg";
 import jardinagemSenem from "@/assets/projects/jardinagem-senem.jpg";
 import jetflixTattoo from "@/assets/projects/jetflix-tattoo.jpg";
 import jraMultimarcas from "@/assets/projects/jra-multimarcas.jpg";
+import kairosPinturas from "@/assets/projects/kairos-pinturas.jpg";
 import kleberLabbati from "@/assets/projects/kleber-labbati.jpg";
 import liderPetsAgropet from "@/assets/projects/lider-pets-agropet.jpg";
 import naveglass from "@/assets/projects/naveglass.jpg";
@@ -47,6 +48,7 @@ const categories = [
   "Jardinagem",
   "Mecânicas",
   "Odontologia",
+  "Pintura",
   "Produtos Naturais",
   "Psicólogos",
   "Tatuagem",
@@ -269,6 +271,14 @@ const projects: Project[] = [
     image: assadaoLichesky,
     text: "Frango assado, costela, cupim e acompanhamentos, com retirada no local ou delivery e pedido pelo WhatsApp.",
     url: "https://siteassadaolichesky.vercel.app",
+  },
+  {
+    name: "Kairós Especialista em Pinturas",
+    category: "Pintura",
+    location: "Balneário Piçarras, SC",
+    image: kairosPinturas,
+    text: "Pintura de áreas internas, áreas externas e portas para casas e espaços comerciais, com orçamento pelo WhatsApp.",
+    url: "https://sitekairospinturas.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
