@@ -4,6 +4,7 @@ import agropecuariaKike from "@/assets/projects/agropecuaria-kike.jpg";
 import anaElisaMamfrim from "@/assets/projects/ana-elisa-mamfrim.jpg";
 import anailde from "@/assets/projects/anailde.jpg";
 import anjosEstetica from "@/assets/projects/anjos-estetica.jpg";
+import assadaoLichesky from "@/assets/projects/assadao-lichesky.jpg";
 import autoEletricaBras from "@/assets/projects/auto-eletrica-bras.jpg";
 import barbeariaMoraes from "@/assets/projects/barbearia-moraes.jpg";
 import dnGessoEletrica from "@/assets/projects/dn-gesso-eletrica.jpg";
@@ -34,6 +35,7 @@ import { SectionHeading, WhatsAppCta } from "./SectionHeading";
 const categories = [
   "Advogados",
   "Agropecuárias",
+  "Alimentação",
   "Barbearias",
   "Climatização",
   "Eletrônicos",
@@ -259,6 +261,14 @@ const projects: Project[] = [
     image: estudioNailJoice,
     text: "Nail designer e instrutora: esmaltação em gel, alongamento, nail art e cursos, com agendamento pelo WhatsApp.",
     url: "https://siteunhasporjoice.vercel.app",
+  },
+  {
+    name: "Assadão Lichesky & Salvador",
+    category: "Alimentação",
+    location: "Balneário Piçarras, SC",
+    image: assadaoLichesky,
+    text: "Frango assado, costela, cupim e acompanhamentos, com retirada no local ou delivery e pedido pelo WhatsApp.",
+    url: "https://siteassadaolichesky.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
