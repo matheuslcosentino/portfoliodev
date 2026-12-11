@@ -11,6 +11,7 @@ import draAline from "@/assets/projects/dra-aline.jpg";
 import edilene from "@/assets/projects/edilene.jpg";
 import elaineSuarez from "@/assets/projects/elaine-suarez.jpg";
 import eletrotec from "@/assets/projects/eletrotec.jpg";
+import estudioNailJoice from "@/assets/projects/estudio-nail-joice.jpg";
 import faceClinic from "@/assets/projects/face-clinic.jpg";
 import fisiorun from "@/assets/projects/fisiorun.jpg";
 import glauciaFerreiraPodologia from "@/assets/projects/glaucia-ferreira-podologia.jpg";
@@ -250,6 +251,14 @@ const projects: Project[] = [
     image: liderPetsAgropet,
     text: "Pet shop e agropecuária com rações, farmácia veterinária, serviços veterinários, petiscos e acessórios, com contato pelo WhatsApp.",
     url: "https://siteliderpetsagropet.vercel.app",
+  },
+  {
+    name: "Estúdio Nail Designer Joice",
+    category: "Estética",
+    location: "Balneário Piçarras, SC",
+    image: estudioNailJoice,
+    text: "Nail designer e instrutora: esmaltação em gel, alongamento, nail art e cursos, com agendamento pelo WhatsApp.",
+    url: "https://siteunhasporjoice.vercel.app",
   },
   {
     name: "Anjos Estética Avançada",
